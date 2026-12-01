@@ -1,5 +1,5 @@
 window.SNAPSHOT = {
-  "updated": "2026-11-28T02:29:09.767Z",
+  "updated": "2026-12-01T04:47:51.373Z",
   "games": {},
   "groups": {
     "322532132": {
@@ -34,7 +34,7 @@ window.SNAPSHOT = {
       "id": "1363818531115761684",
       "guildId": "1552691380378275983",
       "avatar": "assets/img/live/discord-1363818531115761684.png",
-      "avatarUrl": "https://cdn.discordapp.com/avatars/1363818531115761684/217c40f7781f62df16a9e95ed2fdb852.png?size=256"
+      "avatarUrl": "https://cdn.discordapp.com/avatars/1363818531115761684/91ca05a3a81bcaa753a9082b1ae2bc05.png?size=256"
     }
   },
   "discordGuilds": {}
